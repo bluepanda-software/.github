@@ -2,4 +2,4 @@
 
 The home for Blue Panda software
 
-See gobluepanda.com for more information about service offerings
+See [gobluepanda.com](gobluepanda.com) for more information about service offerings
